@@ -4,7 +4,7 @@ A continuación se presenta el índice de las historias de usuario desarrolladas
 
 ## Tabla de contenidos
 
-- [HU-01: Registrar una nueva cuenta](HU-01.md) 
+- [HU-01: Registrar una nueva cuenta](HU_01) 
 - [HU-02: Iniciar sesion en la plataforma](HU-02.md) 
 - [HU-03: Gestionar informacion del perfil](HU-03.md) 
 - [HU-04: Gestionar mis rutinas](HU-04.md) 
