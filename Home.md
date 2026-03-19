@@ -19,3 +19,15 @@ A continuación se presenta el índice de las historias de usuario desarrolladas
 - [ ] **Mateo Cante Garzón:** HU-01, HU-02, HU-03 (cuenta y perfil).
 - [ ] **Diego Alejandro Munévar Pérez:** HU-04, HU-05, HU-09 (rutinas y comunidad).
 - [ ] **Manuela Lovera Lozano:** HU-06, HU-07, HU-08 (detalle de producto y descubrimiento).
+
+### Prototipos y Figma general
+#### Desktop
+##### Prototipo
+https://www.figma.com/proto/DoKEwa5en4zREimP2GdIyI/Skin4All?node-id=75-1263&t=I1lKZ4AD1qiozfl0-1&starting-point-node-id=75%3A1263
+##### Componentes
+https://www.figma.com/design/DoKEwa5en4zREimP2GdIyI/Skin4All?node-id=0-1&t=hWbHdHBAIaFF6Vko-1
+#### Mobile
+##### Prototipo
+https://www.figma.com/proto/DoKEwa5en4zREimP2GdIyI/Skin4All?node-id=1-715&t=hWbHdHBAIaFF6Vko-1
+##### Componentes
+https://www.figma.com/design/DoKEwa5en4zREimP2GdIyI/Skin4All?node-id=1-715&m=dev&t=hWbHdHBAIaFF6Vko-1
