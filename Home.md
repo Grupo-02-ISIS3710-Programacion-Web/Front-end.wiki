@@ -20,7 +20,9 @@ A continuación se presenta el índice de las historias de usuario desarrolladas
 - [ ] **Diego Alejandro Munévar Pérez:** HU-04, HU-05, HU-09 (rutinas y comunidad).
 - [ ] **Manuela Lovera Lozano:** HU-06, HU-07, HU-08 (detalle de producto y descubrimiento).
 
-### Prototipos y Figma general
+---
+
+## Prototipos y Figma general
 #### Desktop
 ##### Prototipo
 https://www.figma.com/proto/DoKEwa5en4zREimP2GdIyI/Skin4All?node-id=75-1263&t=I1lKZ4AD1qiozfl0-1&starting-point-node-id=75%3A1263
